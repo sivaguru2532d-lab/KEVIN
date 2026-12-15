@@ -101,9 +101,11 @@ Kevin flies in, sticks the landing and starts dancing like he fixed everything h
 
 ## 📄 Repository and license
 
-This repository contains the project guide, [five illustrations](images) and supporting files. [Play the hosted experience](https://kevin-pex.vercel.app/) to meet Kevin. The game source, full soundtrack and video are stored separately.
+[Play Kevin online](https://kevin-pex.vercel.app/) or serve this repository with a static web server. The release includes [index.html](index.html), [site.css](site.css), [kevin.js](kevin.js) and the [media](media/) folder. The editable project files are stored separately.
 
-The original material in this repository is available under the [MIT License](LICENSE) © 2026 Siva Guru M. Third-party music, memes, video and other linked media retain their respective rights and licenses.
+**Deploy on Vercel** — Import this repository, choose **Other** as the framework and keep the root directory at `./`. Leave the build command empty and serve the repository root. No package installation or environment variables are needed.
+
+The original material in this repository is available under the [MIT License](LICENSE) © 2026 Siva Guru M. Third-party libraries, fonts, music, memes, video and other media retain their respective rights and licenses. See the [included notices and music credits](licenses/).
 
 ---
 

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kevin Has Admin Access — Psigeon Pex</title>
+<meta name="description" content="One pigeon. Full permissions. Walk the hall, delete gravity and clean up Kevin’s desktop in an interactive 3D comedy.">
+<meta property="og:title" content="Kevin Has Admin Access"><meta property="og:image" content="media/images/kevin-hero.png">
+<meta name="page-type" content="software"><meta name="site-kind" content="gaming">
+<meta name="theme-color" content="#0754fa">
+<link rel="icon" href="media/images/icon.png">
+<link rel="stylesheet" href="site.css?v=11">
+</head>
+<body>
+<a href="#skip" id="skip" class="sr">Open chapter menu</a>
+<div id="film" aria-hidden="true">
+<div id="field"></div>
+<canvas id="water" aria-hidden="true"></canvas>
+<div id="lettering" aria-hidden="true"><svg viewBox="0 0 1000 340" preserveAspectRatio="none"><text x="489" y="317" text-anchor="middle" textLength="988" lengthAdjust="spacingAndGlyphs">KEVIN</text></svg></div>
+<div id="skyBits" aria-hidden="true"></div><div id="rain" aria-hidden="true"></div>
+<video id="fallback" aria-hidden="true" playsinline muted loop preload="none" src="media/video/preview.mp4" poster="media/images/walk.webp"></video>
+<div id="set"></div><div id="shock"></div>
+<div id="hallShade"></div><div id="tunnel"></div>
+<img id="poster" alt="" src="media/images/walk.webp">
+
+</div>
+<main><button id="bird" aria-label="Poke Kevin"></button>
+<section id="access" class="scene active" aria-labelledby="heroTitle">
+<h1 id="heroTitle"><span class="sr">Kevin </span><span class="tape">Has admin access</span></h1>
+<div class="spark s1" aria-hidden="true"></div><div class="spark s2" aria-hidden="true"></div>
+<button class="doodle" id="poke">Don't click him<svg viewBox="0 0 160 82" fill="none" aria-hidden="true"><path d="M5 4 Q24 58 72 41 Q93 26 77 21 C54 16 54 87 149 53 M123 48 L152 52 137 73" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.8"/></svg></button>
+<button class="prop" id="folder" aria-label="Open Kevin’s suspicious folder"><span class="folder-shape"><i></i><b>!</b></span></button>
+<button class="prop" id="esc" aria-label="Press Escape"><span>Esc</span></button>
+<div id="bubbles" aria-hidden="true"></div>
+<button class="meme peek" id="dog" aria-label="Pet Doge"><img src="media/images/doge.webp" alt=""></button>
+<button class="meme peek" id="cat" aria-label="Check on the crying cat"><img src="media/images/cat.webp" alt=""></button>
+
+</section>
+<section class="scene" id="hall" aria-labelledby="hallTitle" inert>
+<div class="viewfinder" aria-hidden="true"></div>
+<div class="hallText">
+<div class="mono rec"><i></i> REC &nbsp; CAM 04 &nbsp; / &nbsp; HALLWAY</div>
+<h2 id="hallTitle"><span>Bro thinks</span><br><span>he’s the </span><em>CEO.</em></h2>
+<button id="playClip" class="solid glass"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2L18 10 4 18Z" fill="currentColor"/></svg>Watch the footage</button>
+</div>
+<button class="hallHint doodle" id="director">Poke the CEO <svg viewBox="0 0 100 57" fill="none" aria-hidden="true"><path d="M94 49Q19 57 14 6M3 21L14 6 31 16" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</section>
+<section class="scene" id="gravity" aria-labelledby="gravityTitle" inert>
+
+<div class="gravityText">
+<p class="mono"><i>!</i> System preferences</p>
+<h2 id="gravityTitle" aria-label="Gravity is optional."><span>Gravity</span><br><span>is</span> <em>optional.</em></h2>
+<button id="delete" class="glass" aria-pressed="false"><span>Delete gravity</span><svg viewBox="0 0 24 24" width="29" height="29" fill="none" stroke="currentColor" stroke-width="2.25" aria-hidden="true"><path d="M22 11V3M22 11Q22 15 18 15H3M10 8L3 15 10 22"/></svg></button>
+</div>
+<div class="physics mono"><span id="force">9.81</span> m/s²</div>
+</section>
+<section class="scene" id="desktop" aria-labelledby="deskTitle" inert>
+<div class="desktopTitle">
+<h2 id="deskTitle">Brainrot.exe</h2></div>
+<div id="challenge"><div id="cleanup" role="status">Close 8 pop-ups in 8 seconds. First × starts the clock.</div>
+<div id="countdown" hidden><span id="tally"></span><meter id="meter" min="0" max="8" value="8" aria-label="Seconds left"></meter><span id="seconds">8.0s</span></div></div>
+<div id="windows"></div>
+<div id="win" hidden><h3>“Thanks, bestie.”</h3><p>Kevin owes you his last brain cell.</p><button class="solid glass" id="redo">Play again</button></div>
+</section>
+<section class="scene" id="final" aria-labelledby="endTitle" inert>
+<h2 id="endTitle">One last<br><em>click.</em></h2>
+<div id="last">
+<button id="tbc" aria-label="To be continued. Play the ending."><img src="media/images/continue.png" alt="To Be Continued"></button>
+
+</div>
+<button class="replay glass" data-go="0">↺ &nbsp; Back to start</button>
+</section>
+</main>
+<button id="enter" aria-label="Play the hallway incident. Scroll to enter the hallway." aria-haspopup="dialog">
+ <video id="sneak" aria-hidden="true" playsinline muted loop preload="none" poster="media/images/walk.webp" src="media/video/preview.mp4"></video>
+ <span class="clipName"><span><i></i> The hallway incident</span><b>Play footage</b></span>
+ <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L21 12 6 21Z" fill="currentColor"/></svg>
+</button>
+<header>
+<button class="brand" data-go="0" aria-label="Psigeon Pex Home">
+<svg viewBox="0 0 48 43" width="42" height="39" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 38 15 20 4 6Q3 2 7 3L20 13Q24 2 33 3Q42 3 43 13L48 17 41 18Q41 25 34 31Q26 39 13 36L4 41Q1 42 3 38ZM35 9a3 3 0 1 0 0 6 3 3 0 1 0 0-6ZM13 29Q23 32 29 20Q18 26 13 29Z"/></svg>Psigeon Pex<sup>®</sup>
+</button>
+<button id="resume" aria-label="Play animations" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2v20l16-10z"/></svg>Play animations</button>
+<div class="tools">
+<button id="audio" class="glass" aria-label="Mute audio" aria-pressed="true"><i class="wave"><b></b><b></b><b></b><b></b><b></b></i><span>Sound on</span></button>
+<button id="menu" class="glass" aria-expanded="false" aria-controls="directory">Menu <i></i></button>
+</div>
+</header>
+<footer>
+<div class="mono progress" title="Drag to scroll through Kevin’s world"><span id="number">01</span><i><b></b></i>05<input type="range" id="scrub" aria-label="Scroll through scenes" min="0" max="4000" value="0"></div>
+<button id="down" class="glass" aria-label="Next chapter">↓</button>
+<button id="points" class="glass mono" title="How aura works"><svg width="19" height="21" viewBox="0 0 19 21" fill="#fff428" aria-hidden="true"><path d="M9 0 1 13H8L6 21 18 8H11L15 0Z"/></svg><span id="aura">0</span> aura</button>
+</footer>
+<output id="toast" aria-live="polite"></output>
+<dialog id="arrival" aria-label="Enter Kevin’s world">
+  <button id="begin" autofocus>
+    <i class="wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i>
+    Enter with sound
+    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5v8H4m5-5-5 5 5 5"/></svg>
+  </button>
+</dialog>
+<dialog id="directory" aria-label="Scene menu"><div class="dialogHead"><b>Psigeon Pex / Index</b><button class="close" aria-label="Close menu">✕</button></div>
+<nav aria-label="Chapters"><button data-go="0">Admin access</button><button data-go="1">Hallway incident</button><button data-go="2">Gravity</button><button data-go="3">Brainrot.exe</button><button data-go="4">The finale</button></nav>
+<div class="preferences"><button id="track" title="Restart music on page 1">Replay track ♫</button><button id="motion" aria-pressed="false">Pause motion</button></div></dialog>
+<dialog id="evidence" aria-label="Hallway footage"><div class="dialogHead"><b>CAM 04 / The hallway incident</b><button class="close" aria-label="Close video and enter Gravity">✕</button></div><video data-video="media/video/hall.mp4?v=11" playsinline controls preload="none" poster="media/images/walk.webp"></video></dialog>
+<dialog id="outro" aria-label="To be continued">
+  <div id="ending"><div id="flash"></div><img src="media/images/continue.png" alt="To Be Continued"><div class="bar"></div></div>
+  <div id="creditsPlayer" hidden></div>
+  <div class="endControls">
+    <button class="close">Cancel</button>
+    <span class="mono" role="status">To be continued…</span>
+    <a id="continueLink" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&amp;autoplay=1" rel="noreferrer">Skip ↗</a>
+  </div>
+</dialog>
+<audio id="sting" src="media/sfx/continue.mp3" preload="none"></audio>
+<noscript><p class="loadError">Enable JavaScript to play Kevin.</p></noscript>
+<div id="missing" class="sr" role="status">Loading Kevin…</div>
+<script>
+setTimeout(function(){var e=document.getElementById('missing');if(e)e.className='loadError'},1800)
+function showLoadError(){
+ var e=document.getElementById('missing')
+ if(e){e.className='loadError';e.innerHTML='Kevin couldn’t load. <a href="">Reload</a>'}
+}
+</script>
+<script defer src="kevin.js?v=11" onerror="showLoadError()"></script>
+</body></html>
